@@ -27,8 +27,8 @@ Tasks
 | id            | integer       | not null, PK              |
 | name          | string        | not null                  |
 | notes         | string        | not null                  |
-| dueDate       | string        | not null                  |
-| completed     | Boolean       | not null                  |
+| dueDate       | datetime      |                           |
+| completed     | Boolean       |                           |
 | listId        | integer       | not null, FK              |
 | userId        | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
