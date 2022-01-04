@@ -8,8 +8,8 @@ Users
 | username      | string        | not null, unique          |
 | email         | string        | not null, indexed, unique |
 | hashedPassword| string.binary | not null                  |
-| created_at    | datetime      | not null                  |
-| updated_at    | datetime      | not null                  |
+| created_at    | timestamp     | not null                  |
+| updated_at    | timestamp     | not null                  |
 
 Lists
 | Column name   | Data Type     | Details                   |
@@ -17,8 +17,8 @@ Lists
 | id            | integer       | not null, PK              |
 | name          | string        | not null                  |
 | userId        | integer       | not null, FK              |
-| created_at    | datetime      | not null                  |
-| updated_at    | datetime      | not null                  |
+| created_at    | timestamp     | not null                  |
+| updated_at    | timestamp     | not null                  |
 * `userId` references `users` table
 
 Tasks
@@ -27,11 +27,11 @@ Tasks
 | id            | integer       | not null, PK              |
 | name          | string        | not null                  |
 | notes         | string        | not null                  |
-| dueDate       | datetime      |                           |
+| dueDate       | timestamp     |                           |
 | completed     | Boolean       |                           |
 | listId        | integer       | not null, FK              |
 | userId        | integer       | not null, FK              |
-| created_at    | datetime      | not null                  |
-| updated_at    | datetime      | not null                  |
+| created_at    | timestamp     | not null                  |
+| updated_at    | timestamp     | not null                  |
 * `userId` references `users` table
 * `listId` references `lists` table
