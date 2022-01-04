@@ -1,4 +1,4 @@
-# Remember the Milk Clone - website for users to create task lists 
+# Made the List - Remember the Milk Clone - website for users to create task lists 
 
 ## 1. Login system
 * create user w/ password
