@@ -1,9 +1,9 @@
 # Users
 ## Introduction
 Max needs to focus. Max knows, that multitasking is a myth. To do deep work, Max must declutter his mind. 
-“I have an appointment with my manager at 10.”
-“It’s leg day at the gym this afternoon”
-“I need to pick up milk for the kids after work.”
+* “I have an appointment with my manager at 10.”
+* “It’s leg day at the gym this afternoon”
+* “I need to pick up milk for the kids after work.”
 Max knows what he needs to do, but what if he didn't need to remind himself, over and over again, in his own head? information, out of his mind, on “paper,” in one place?
 This is why Max schedules his tasks with APP. It’s smarter than paper (more sustainable too). It’s cheaper than an assistant.
 ***
