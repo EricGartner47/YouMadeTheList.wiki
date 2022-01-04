@@ -5,7 +5,7 @@
 * user should be able to delete account 
 * user should be able to edit information
 * user should be able to login and log out
-## 2. Hosting on Heroku
+## 2. Hosting on Heroku / Docker
 ## 3. Tasks
 * user should be able to create a task
 * user should be able to view a task 
