@@ -7,7 +7,7 @@ Max needs to focus. Max knows, that multitasking is a myth. To do deep work, Max
 ***
 ## The Solution
 Max knows what he needs to do, but what if he didn't need to remind himself, over and over again, in his own head? information, out of his mind, on “paper,” in one place?
-This is why Max schedules his tasks with APP. It’s smarter than paper (more sustainable too). It’s cheaper than an assistant.
+This is why Max schedules his tasks with Made the List. It’s smarter than paper (more sustainable too). It’s cheaper than an assistant.
 ***
 ## Tasks
 Max schedules some new tasks today.
