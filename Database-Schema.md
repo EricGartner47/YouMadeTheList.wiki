@@ -26,9 +26,9 @@
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
 | name          | string        | not null                  |
-| notes         | string        | not null                  |
+| notes         | string        |                           |
 | dueDate       | timestamp     |                           |
-| completed     | Boolean       |                           |
+| completed     | Boolean       | not null, default false   |
 | listId        | integer       | not null, FK              |
 | userId        | integer       | not null, FK              |
 | created_at    | timestamp     | not null                  |
