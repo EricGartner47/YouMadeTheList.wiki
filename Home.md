@@ -1,6 +1,6 @@
 Welcome to the You Made The List wiki!
 
-## [Feature List](./Feature-List)
+## [MVP Feature List](./MVP-Feature-List)
 ## [User Stories](./User-Stories)
 ## [Database Schema](./Database-Schema)
 ## [API Routes](./API-Documentation)
