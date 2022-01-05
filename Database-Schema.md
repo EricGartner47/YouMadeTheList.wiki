@@ -1,5 +1,5 @@
 
-Users
+## Users
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
@@ -11,7 +11,7 @@ Users
 | created_at    | timestamp     | not null                  |
 | updated_at    | timestamp     | not null                  |
 
-Lists
+## Lists
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
@@ -21,7 +21,7 @@ Lists
 | updated_at    | timestamp     | not null                  |
 * `userId` references `users` table
 
-Tasks
+## Tasks
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
