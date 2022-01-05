@@ -1,96 +1,114 @@
-# Example Redux State
+# Redux State
 
 ```javascript
 {
    users: {
       1: {
-         id: 1,
-         username: "Demo",
-         email: "demo@aa.io"
+         id: 1, 
+         firstName: "Demo"
+         lastName: "User"
+         username: "DemoUser",
+         email: "demo@demoemail.com"
+         hashedPassword: 1234
       },
    },
-   todolists: {
+   Lists: {
       1: {
          id: 1,
-         title: "Chores",
-         description: "",
-         todo_item_ids: [1, 2, 3, 4]
+         name: "Groceries",
+         userId: 1
       },
       2: {
          id: 2,
-         title: "Groceries",
-         description: "Things I've eaten and need more of",
-         todo_item_ids: [5, 6, 7, 8]
+         name: "Christmas Presents",
+         userId: 1
       },
    },
-   todos: {
+   Tasks: {
       1: {
          id: 1,
-         title: "Kitchen counters",
-         description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
+         name: "Milk",
+         notes: "Remember the Milk"
+         dueDate: Dec 13 2021 07:15
+         completed: false,
+         listId: 1
+         userId: 1
       },
       2: {
          id: 2,
-         title: "Clean toilet",
-         description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
+         name: "Eggs",
+         notes: "Remember the Eggs"
+         dueDate: Dec 13 2021 07:15
+         completed: false,
+         listId: 1
+         userId: 1
       },
       3: {
          id: 3,
-         title: "Vacuum living room",
-         description: "",
-         complete: true,
-         todolist_id: 1
+         name: "Pasta",
+         notes: "Remember the Pasta"
+         dueDate: Dec 13 2021 07:15
+         completed: false,
+         listId: 1
+         userId: 1
       },
       4: {
          id: 4,
-         title: "Laundry",
-         description: "Wash, Dry, Fold AND put it away, please",
-         complete: false,
-         todolist_id: 1
+         name: "Sauce",
+         notes: "Remember the Sauce"
+         dueDate: Dec 13 2021 07:15
+         completed: false,
+         listId: 1
+         userId: 1
       },
       5: {
          id: 5,
-         title: "Bananas",
-         description: "organic, slightly green",
-         complete: false,
-         todolist_id: 2
+         name: "Brother",
+         notes: "Brother wants new work boots"
+         dueDate: Dec 20 2021 09:30
+         completed: false,
+         listId: 2
+         userId: 1
       },
       6: {
          id: 6,
-         title: "Eggs",
-         description: "",
-         complete: false,
-         todolist_id: 2
+         name: "Sister",
+         notes: "Sister wants perfume"
+         dueDate: Dec 20 2021 09:30
+         completed: false,
+         listId: 2
+         userId: 1
       },
       7: {
          id: 7,
-         title: "Bread",
-         description: "",
-         complete: false,
-         todolist_id: 2
+         name: "Mom",
+         notes: "Mom wants an iPad"
+         dueDate: Dec 20 2021 09:30
+         completed: false,
+         listId: 2
+         userId: 1
       },
       8: {
          id: 8,
-         title: "Peanut Butter",
-         description: "it better be crunchy",
-         complete: false,
-         todolist_id: 2
+         name: "Dad",
+         notes: "Dad wants a new power tool"
+         dueDate: Dec 20 2021 09:30
+         completed: false,
+         listId: 2
+         userId: 1
       },
    },
    session: {
       user: {
          id: 1,
-         name: 'Demo'
+         username: 'Demo'
       }
    },
    errors: [
          "Unauthorized",
          "Incorrect username/password combination",
-         "Title cannot exceed 20 characters in length"
+         "Task name cannot exceed 200 characters in length",
+         "List name cannot exceed 100 character in length"
       ]
 }
 ```
