@@ -12,7 +12,7 @@
          hashedPassword: 1234
       },
    },
-   Lists: {
+   lists: {
       1: {
          id: 1,
          name: "Groceries",
@@ -24,7 +24,7 @@
          userId: 1
       },
    },
-   Tasks: {
+   tasks: {
       1: {
          id: 1,
          name: "Milk",
