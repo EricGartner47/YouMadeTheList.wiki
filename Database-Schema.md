@@ -1,4 +1,4 @@
-[Database link](https://dbdiagram.io/d/61d4db583205b45b73d71cfb)
+[Database](https://dbdiagram.io/d/61d4db583205b45b73d71cfb)
 
 ## Users
 | Column name   | Data Type     | Details                   |
