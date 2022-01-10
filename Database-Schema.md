@@ -30,6 +30,7 @@
 | notes         | string        |                           |
 | due_date      | timestamp     |                           |
 | completed     | Boolean       | not null, default false   |
+| completed_date| timestamp     |                           |
 | list_id       | integer       | not null, FK              |
 | user_id       | integer       | not null, FK              |
 | created_at    | timestamp     | not null                  |
