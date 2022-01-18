@@ -1,8 +1,6 @@
 `/api/auth/`
 * GET - authenticates user
 
-* DELETE - logs out user
-
 `/api/auth/login`
 * GET - logs in user
 
