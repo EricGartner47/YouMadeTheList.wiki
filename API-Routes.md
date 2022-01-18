@@ -13,7 +13,7 @@
 `/api/auth/unauthorized`
 * GET - returns unauthorized JSON when authentication fails
 
-`/api/users`
+`/api/users/`
 * GET - returns all users
 
 `/api/users/:id`
