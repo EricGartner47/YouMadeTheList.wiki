@@ -16,6 +16,9 @@
 `/api/users`
 * GET - returns all users
 
+`/api/users/:id`
+* GET - return user with id
+
 `/api/users/:id/tasks`
 * GET - retrieves tasks that a user has created
 * POST - creates a new task for a user
@@ -26,9 +29,6 @@
 
 `/api/users/:id/tasks/:list_id`
 * GET - retrieves tasks in lists
-
-`/api/users/:id/lists/:list_id/tasks`
-* GET - retrieves tasks that are in a list that a user has created
 
 `/api/tasks/:id`
 * GET - retrieves a task's information
