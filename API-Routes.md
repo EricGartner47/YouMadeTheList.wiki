@@ -16,11 +16,7 @@
 * GET - returns unauthorized JSON when authentication fails
 
 `/api/users`
-* POST - signs up a new user
-
-`/api/users/:id`
-* PUT - updates a user's information
-* DELETE - deletes a user's account
+* GET - returns all users
 
 `/api/users/:id/tasks`
 * GET - retrieves tasks that a user has created
@@ -30,10 +26,8 @@
 * GET  - retrieves lists that a user has created
 * POST - creates a new list for a user
 
-`/api/users/:id/lists/:listId`
-* GET - retrieves information for a specific list that the user has created
-* PUT - updates a list that a user has created
-* DELETE - deletes a list that a user has created
+`/api/users/:id/tasks/:list_id`
+* GET - retrieves tasks in lists
 
 `/api/users/:id/lists/:listId/tasks`
 * GET - retrieves tasks that are in a list that a user has created
@@ -42,3 +36,7 @@
 * GET - retrieves a task's information
 * PUT - updates a task
 * DELETE - deletes a task
+
+`/api/lists/:id`
+* PUT - update list
+* DELETE - delete list
