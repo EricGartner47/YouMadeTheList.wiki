@@ -27,7 +27,7 @@
 `/api/users/:id/tasks/:list_id`
 * GET - retrieves tasks in lists
 
-`/api/users/:id/lists/:listId/tasks`
+`/api/users/:id/lists/:list_id/tasks`
 * GET - retrieves tasks that are in a list that a user has created
 
 `/api/tasks/:id`
