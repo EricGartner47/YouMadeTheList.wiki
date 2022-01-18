@@ -1,7 +1,19 @@
-`/api/session`
-* GET - restores logged-in user
-* POST - logs in user
+`/api/auth/`
+* GET - authenticates user
+
 * DELETE - logs out user
+
+`/api/auth/login`
+* GET - logs in user
+
+`/api/auth/logout`
+* GET - logs out user
+
+`/api/auth/signup`
+* POST - creates user
+
+`/api/auth/unauthorized`
+* GET - returns unauthorized JSON when authentication fails
 
 `/api/users`
 * POST - signs up a new user
